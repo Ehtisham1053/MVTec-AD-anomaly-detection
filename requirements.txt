@@ -1,0 +1,45 @@
+# Core
+torch
+torchvision
+numpy
+pandas
+scikit-learn
+opencv-python
+albumentations
+Pillow
+
+# Training / logging / viz
+tqdm
+matplotlib
+rich
+wandb  # optional; can remove
+
+# Configs / utils
+omegaconf
+PyYAML
+pydantic
+loguru
+
+# XAI
+captum
+
+# Serving
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Export
+onnx
+onnxruntime
+
+# QA
+pytest
+pytest-cov
+black
+isort
+flake8
+mypy
+
+# Notebooks
+jupyter
+ipywidgets

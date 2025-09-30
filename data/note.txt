@@ -1,0 +1,8 @@
+Dataset
+
+MVTec AD: 15 categories (bottle, cable, tile, leather, screw, zipper, …).
+train/good = only normal images
+test/ = mix of good + defect types
+ground_truth/ masks for anomalous test images (pixel-level eval)
+
+You can download it from the official MVTec website (accept license, download, extract per category).
